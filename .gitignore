@@ -1,0 +1,19 @@
+# API keys — never push
+.env
+
+# Virtual environment — too large
+venv/
+
+# Vector database — rebuilt from documents
+vectorstore/
+
+# Confidential documents
+documents/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
